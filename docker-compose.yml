@@ -1,0 +1,7 @@
+services:
+  web:
+    build: .
+    container_name: baliyamaan-web
+    ports:
+      - "8088:80"
+    restart: always
